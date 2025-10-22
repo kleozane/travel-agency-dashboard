@@ -1,8 +1,15 @@
-import React from 'react'
+import {Header} from "~/components";
 
 const AllUsers = () => {
   return (
-    <div>Users Table</div>
+    <main className='dashbpard wrapper'>
+      <Header
+            title="Trips page"
+            description="Check users in real time"
+      />
+
+        All Users Page Content
+    </main>
   )
 }
 
